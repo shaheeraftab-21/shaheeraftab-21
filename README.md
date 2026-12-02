@@ -1,6 +1,6 @@
 <div align="center">
 
-![Shaheer Aftab, Software Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0A66C2&height=200&section=header&text=Shaheer%20Aftab&fontSize=48&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20Web%20%26%20Machine%20Learning&descSize=18&descAlignY=68)
+[![Shaheer Aftab, Software Engineer](https://raw.githubusercontent.com/shaheeraftab-21/shaheeraftab-21/main/assets/banner.svg)](https://shaheeraftab-portfolio.vercel.app/)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shaheeraftab--portfolio.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://shaheeraftab-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shaheeraftab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaheeraftab/)
@@ -51,6 +51,6 @@ I'm a software engineering student at **COMSATS University Islamabad, Lahore Cam
 
 **See the full portfolio, résumé and more at [shaheeraftab-portfolio.vercel.app](https://shaheeraftab-portfolio.vercel.app/)**
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0A66C2&height=100&section=footer)
+
 
 </div>
